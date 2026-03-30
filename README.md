@@ -93,6 +93,10 @@ To use this with Claude Desktop, add the following to your `claude_desktop_confi
 }
 ```
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/magarcia-mcp-server-giphy).
+
 ## Development
 
 ```bash
